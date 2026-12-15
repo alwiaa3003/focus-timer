@@ -39,6 +39,24 @@ The installers are written to:
 - `src-tauri\target\release\bundle\nsis\` (`.exe`)
 - `src-tauri\target\release\bundle\msi\` (`.msi`)
 
+## Make a release
+
+```powershell
+npm run release
+```
+
+This runs the tests, builds the setup `.exe` and saves it in the `release` folder. A normal build
+leaves folder paths from your PC, including your Windows username, inside the app. This one replaces
+them and stops if any are left. Build files go to `%USERPROFILE%\.cargo-target\focus-timer` unless
+`CARGO_TARGET_DIR` is set.
+
+Before a new release, raise the version in `package.json`, `src-tauri\tauri.conf.json` and
+`src-tauri\Cargo.toml`. To publish it with the [GitHub CLI](https://cli.github.com):
+
+```powershell
+gh release create v1.2.3 release/Focus-Timer_1.2.3_x64-setup.exe --generate-notes
+```
+
 ## How it behaves
 
 - **Space** starts and pauses. In settings and the calendar, **Esc** goes back.
