@@ -1,0 +1,54 @@
+@property --bg { syntax: "<color>"; inherits: true; initial-value: #fff1e3; }
+@property --bg-2 { syntax: "<color>"; inherits: true; initial-value: #ffdcc4; }
+@property --surface { syntax: "<color>"; inherits: true; initial-value: #fffaf4; }
+@property --track { syntax: "<color>"; inherits: true; initial-value: #f8d3ba; }
+@property --accent { syntax: "<color>"; inherits: true; initial-value: #b9502a; }
+@property --on-accent { syntax: "<color>"; inherits: true; initial-value: #ffffff; }
+@property --text { syntax: "<color>"; inherits: true; initial-value: #55382b; }
+@property --muted { syntax: "<color>"; inherits: true; initial-value: #805c4b; }
+
+:root {
+  --fur: #fffdfa;
+  --fur-line: #d9c3b8;
+  --belly: #f6e9e1;
+  --pink: #ffc4c4;
+  --nose: #ee8d93;
+  --ink: #4a3734;
+  --carrot: #ff9b4a;
+  --carrot-dark: #e07a2a;
+  --leaf: #58a866;
+
+  color-scheme: light;
+  transition:
+    --bg 0.8s ease, --bg-2 0.8s ease, --surface 0.8s ease, --track 0.8s ease,
+    --accent 0.8s ease, --on-accent 0.8s ease, --text 0.8s ease, --muted 0.8s ease;
+}
+
+:root[data-mode="dark"] { color-scheme: dark; }
+
+:root[data-phase="focus"] {
+  --bg: #fff1e3; --bg-2: #ffdcc4; --surface: #fffaf4; --track: #f8d3ba;
+  --accent: #b9502a; --on-accent: #ffffff; --text: #55382b; --muted: #805c4b;
+}
+:root[data-phase="focus"][data-mode="dark"] {
+  --bg: #33231d; --bg-2: #462d23; --surface: #553a2e; --track: #5f4133;
+  --accent: #ffab85; --on-accent: #3a2018; --text: #ffeadd; --muted: #d8b5a3;
+}
+
+:root[data-phase="shortBreak"] {
+  --bg: #e9f9f0; --bg-2: #c9eedb; --surface: #f7fefa; --track: #b5e0ca;
+  --accent: #23775a; --on-accent: #ffffff; --text: #22483a; --muted: #466e5e;
+}
+:root[data-phase="shortBreak"][data-mode="dark"] {
+  --bg: #172c25; --bg-2: #1f3d32; --surface: #294d40; --track: #2f5748;
+  --accent: #86dfba; --on-accent: #11332a; --text: #def7ec; --muted: #a3cbbb;
+}
+
+:root[data-phase="longBreak"] {
+  --bg: #f3eefe; --bg-2: #dfd3fa; --surface: #fcfaff; --track: #d2c3f3;
+  --accent: #6d4fb8; --on-accent: #ffffff; --text: #3e3160; --muted: #675988;
+}
+:root[data-phase="longBreak"][data-mode="dark"] {
+  --bg: #241e38; --bg-2: #31284e; --surface: #40355f; --track: #483b6d;
+  --accent: #c3aefc; --on-accent: #281c4a; --text: #efe9ff; --muted: #bdb0dd;
+}
