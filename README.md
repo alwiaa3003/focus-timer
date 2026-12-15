@@ -13,6 +13,15 @@ Built with Tauri v2, React, Vite and TypeScript.
   <img src="docs/focus-dark.png" width="30%" alt="Focus session in dark mode">
 </p>
 
+## Download
+
+**[Download Focus Timer for Windows](https://github.com/alwiaa3003/focus-timer/releases/latest)**
+
+Pick the `setup.exe` file under **Assets** and run it. The installer isn't code-signed, so Windows may
+show a SmartScreen warning. Choose **More info**, then **Run anyway**.
+
+The rest of this page is for building the app yourself.
+
 ## What you need
 
 - [Node.js](https://nodejs.org) 22.12 or newer
@@ -86,7 +95,3 @@ gh release create v1.2.3 release/Focus-Timer_1.2.3_x64-setup.exe --generate-note
 - `src/components/`: the interface, including the SVG bunny
 - `src/theme.css`: colors for each state in light and dark mode
 - `src-tauri/src/lib.rs`: tray icon, hide-to-tray, and the once-a-second tick
-
-## License
-
-[MIT](LICENSE)
