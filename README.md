@@ -3,6 +3,16 @@
 A small pomodoro timer for Windows with a bunny that types, snacks and naps along with you.
 Built with Tauri v2, React, Vite and TypeScript.
 
+<p align="center">
+  <img src="docs/focus.png" width="30%" alt="Focus session: the bunny types on a tiny laptop">
+  <img src="docs/short-break.png" width="30%" alt="Short break: the bunny eats a carrot">
+  <img src="docs/long-break.png" width="30%" alt="Long break: the bunny naps">
+</p>
+<p align="center">
+  <img src="docs/calendar.png" width="30%" alt="Calendar with focus days joined into a streak">
+  <img src="docs/focus-dark.png" width="30%" alt="Focus session in dark mode">
+</p>
+
 ## What you need
 
 - [Node.js](https://nodejs.org) 22.12 or newer
@@ -76,3 +86,7 @@ gh release create v1.2.3 release/Focus-Timer_1.2.3_x64-setup.exe --generate-note
 - `src/components/`: the interface, including the SVG bunny
 - `src/theme.css`: colors for each state in light and dark mode
 - `src-tauri/src/lib.rs`: tray icon, hide-to-tray, and the once-a-second tick
+
+## License
+
+[MIT](LICENSE)
